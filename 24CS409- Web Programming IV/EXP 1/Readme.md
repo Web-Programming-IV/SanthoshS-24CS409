@@ -1,26 +1,11 @@
+﻿# Experiment 1 — Introduction to MERN Stack
 
-# EXPERIMENT 01
+**Aim:** Demonstrate how React, Express, Node.js and MongoDB fit together in the FitLife-AI project.
 
-## Title
-Write the experiment title here.
+**Procedure:** Run the React client and Express API separately. The client requests `/api/health`; the API returns a JSON health status and its MongoDB connection state.
 
-## Aim
-Write the aim of the experiment.
+**Files:** `client/HealthPanel.jsx`, `server/server.js`, `server/package.json`, `server/.env.example`.
 
-## Algorithm
-Write the algorithm of the experiment.
+**Run:** In `server`, run `npm install`, copy `.env.example` to `.env`, then `npm start`. In a React/Vite client, copy `HealthPanel.jsx` into `src/` and render `<HealthPanel />`; configure Vite to proxy `/api` to `http://localhost:5000` (or set `VITE_API_URL`).
 
-## Software Required
-MongoDB/ Node.js/ Express.js/ React
-
-## Program
-Write the program of the expriment.
-
-## Output
-Attach screenshots of the executed queries.
-
-## Result
-Mention the outcome of the experiment.
-
-## Date of Submission
-DD/MM/YYYY
+**Expected output:** A panel reports API status and database status. MongoDB may be disconnected until a local or Atlas URI is configured.
