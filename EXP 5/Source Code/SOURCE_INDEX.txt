@@ -1,0 +1,15 @@
+EXP 5 source snapshot. Original files are copied, not moved.
+Paths below are relative to the repository root.
+.env, .env.local, .git, node_modules, and build outputs are excluded.
+
+src/App.tsx -> src/App.tsx | SHA256 DC42E7AB784AF574095B960F2AADBAFB8689141C506A960E5521E40D2C56087E
+src/Auth.tsx -> src/Auth.tsx | SHA256 55FAA5F5E1A0CF5C4BA0845B20DFEE8CDC64D787A5FAB95EC792FE9104990D3B
+src/services/profileApi.ts -> src/services/profileApi.ts | SHA256 0D7219A05AD367AB1340A82265C9369C581ADA6AFB95B4C7973AF00D96002C52
+src/services/profileFlow.ts -> src/services/profileFlow.ts | SHA256 848243F2D3B6913E2BA36C130B4CEE661BCCA68E42FFE10CC69FAAEDB6E51AA2
+src/services/nutritionEstimator.ts -> src/services/nutritionEstimator.ts | SHA256 8D977EB9D63A3445C81821836ED73C22382E3502EE2F80ACB7D5C3D8FBE67ADB
+backend/src/middleware/errorHandler.ts -> backend/src/middleware/errorHandler.ts | SHA256 786FD0639C4B8B3AAF99D784099D35BBF9ED15B8FEF6DDA0E32988CFBFFC7057
+backend/src/controllers/trackerController.ts -> backend/src/controllers/trackerController.ts | SHA256 2E81286E963BDC4594DB4AABD5BB024E977BBA50E842E6716210D353DAA847D5
+backend/src/services/trackerService.ts -> backend/src/services/trackerService.ts | SHA256 F3B3C36A8C441852BF0A816FF017193E7988D0605236CF7D9671D01D586010EF
+backend/src/services/profileService.ts -> backend/src/services/profileService.ts | SHA256 97AF89C26366FFA08CF7EB84ECCD8DC0EC094595B226916B0C4FE00BEF92C1B9
+backend/src/tests/schemaValidation.test.ts -> backend/src/tests/schemaValidation.test.ts | SHA256 605E6E117811FCB8CF11A1DDD4C9BC85B81E6AE9D358DF74F5F111BB85563C1A
+backend/src/tests/profileApi.test.ts -> backend/src/tests/profileApi.test.ts | SHA256 0262BF24CA9CF0F2482EB86AFA640C52D9ECE19F619A054D8E5B82304F13CC49

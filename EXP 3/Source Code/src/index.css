@@ -1,0 +1,2 @@
+@import 'tailwindcss';
+*{box-sizing:border-box}html{min-width:320px;min-height:100%;background:#f7f9f7}body{margin:0;min-width:320px;min-height:100vh}button{font-family:inherit}#root{min-height:100vh}::selection{background:#c9f2dc;color:#143d2b}button:disabled{cursor:not-allowed}

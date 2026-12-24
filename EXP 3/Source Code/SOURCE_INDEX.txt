@@ -1,0 +1,13 @@
+EXP 3 source snapshot. Original files are copied, not moved.
+Paths below are relative to the repository root.
+.env, .env.local, .git, node_modules, and build outputs are excluded.
+
+src/main.tsx -> src/main.tsx | SHA256 6E9E5807FCBD48B75A96DB5CBEF36C996262196BE42E6D4760DC86BABBE61AD2
+src/App.tsx -> src/App.tsx | SHA256 DC42E7AB784AF574095B960F2AADBAFB8689141C506A960E5521E40D2C56087E
+src/App.css -> src/App.css | SHA256 77364683303721FB88063EFFC5920B147916389A94DC3F49E961C3B91AC881A1
+src/index.css -> src/index.css | SHA256 2BF4CEF43CD5F1DF9D67CFE102A86FD4AE4689A87BF0C47A5CC153676D03948D
+src/Auth.tsx -> src/Auth.tsx | SHA256 55FAA5F5E1A0CF5C4BA0845B20DFEE8CDC64D787A5FAB95EC792FE9104990D3B
+src/components/ui/Primitives.tsx -> src/components/ui/Primitives.tsx | SHA256 A1378432AAC9E7BE4971E81E4B1C6C4358F6D01B34F49557153C2AD683A36655
+src/components/workouts/WorkoutDashboard.tsx -> src/components/workouts/WorkoutDashboard.tsx | SHA256 A005288F476C19638DC49369B778CC698A6E11A0AAB9CA9DACF7635F5724F02B
+src/components/workouts/WorkoutSession.tsx -> src/components/workouts/WorkoutSession.tsx | SHA256 687DDA922973A52CF0BDA95F2C1173FB0AD859CEBD51C9BBCA3D90FC2218F36E
+src/components/workouts/WorkoutDesignSystem.tsx -> src/components/workouts/WorkoutDesignSystem.tsx | SHA256 E004DD7D03FAD1BCEA2E7EF70000C299238D915A24DE38299A15EE00C840CC90

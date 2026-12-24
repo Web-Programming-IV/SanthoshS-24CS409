@@ -1,0 +1,17 @@
+EXP 2 verification evidence
+Date: 2026-12-24
+Title label: REST APIs
+Commands: cd backend; npm test
+
+Current verification summary:
+- Frontend build: PASS.
+- Backend build and automated suite: PASS (53 tests total across schema, profile API, CORS, Socket.IO, and analytics).
+- Frontend lint: PASS.
+- Frontend profile tests: PASS (8).
+- Nutrition estimator: PASS.
+- Tracker API mapping tests: PASS (3, mocked HTTP).
+
+Experiment-specific status:
+- Backend build and automated tests passed.
+- Tracker frontend request mapping tests passed with mocked HTTP.
+- Live MongoDB tracker CRUD is not verified.

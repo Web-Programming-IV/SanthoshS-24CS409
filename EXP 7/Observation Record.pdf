@@ -1,0 +1,142 @@
+%PDF-1.4
+% FitLife AI observation
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3164 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 7) Tj ET
+BT /F2 18 Tf 1 0 0 1 52.0 744.0 Tm (WEB PROGRAMMING IV) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.0 717.0 Tm (OBSERVATION RECORD  |  EXPERIMENT 7) Tj ET
+BT /F2 15 Tf 1 0 0 1 52.0 694.0 Tm (Real-Time Web Application using WebSockets) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 671.0 Tm (1. Title) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 653.0 Tm (Experiment 7: Real-Time Web Application using WebSockets) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 636.5 Tm (2. Aim) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 618.5 Tm (Relay authenticated workout activity between FitLife AI sessions using Socket.IO.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 602.0 Tm (3. Algorithm) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 584.0 Tm (1. Create Socket.IO on the existing Express HTTP server.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 570.5 Tm (2. Send a Firebase ID token in the client handshake.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 557.0 Tm (3. Verify the token and join the room derived from the verified UID.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 543.5 Tm (4. Validate activity events and reject unknown or invalid fields.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 530.0 Tm (5. Relay accepted activity only to other sockets in the same UID room.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 513.5 Tm (4. Software Required) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 495.5 Tm (- Node.js and Express) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 482.0 Tm (- Socket.IO server and client) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 468.5 Tm (- Firebase Authentication and Firebase Admin SDK) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 455.0 Tm (- React and TypeScript) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 441.5 Tm (- Node.js test runner) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 425.0 Tm (5. Program) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 407.0 Tm (Relevant implementation excerpt; full source is in the project and curated Source Code folder.) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 393.5 Tm (// backend/src/realtime/socketServer.ts) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 383.5 Tm (const uidRoom = \(uid: string\) => `user:${uid}`) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 373.5 Tm (io.to\(uidRoom\(uid\)\).except\(socket.id\).emit\('fitness:activity:updated', payload\)) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 360.5 Tm (6. Output) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 342.5 Tm (- Socket.IO synthetic integration test passed.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 329.0 Tm (- The test covers token rejection, same-UID delivery, cross-UID isolation, invalid payloads, and discon) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 315.5 Tm (nect.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 302.0 Tm (- Real two-browser delivery and screenshots are pending.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 285.5 Tm (7. Result) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 267.5 Tm (Authenticated Socket.IO validation and UID room isolation pass the synthetic integration test. Real brow) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 254.0 Tm (ser reconnection and live two-session delivery are not claimed.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 237.5 Tm (8. Date of Submission) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 219.5 Tm (24/12/2026 \(record preparation date; institutional submission date to be confirmed\)) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 203.0 Tm (9. Rubrics) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 1) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2325 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 7) Tj ET
+0.90 g 52 725 50 23 re f 0 g
+0.65 G 0.5 w 52 725 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 731.0 Tm (S.No) Tj ET
+0.90 g 102 725 420 23 re f 0 g
+0.65 G 0.5 w 102 725 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 731.0 Tm (Rubrics) Tj ET
+0.90 g 522 725 70 23 re f 0 g
+0.65 G 0.5 w 522 725 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 731.0 Tm (Marks) Tj ET
+0.65 G 0.5 w 52 702 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 708.0 Tm (1) Tj ET
+0.65 G 0.5 w 102 702 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 708.0 Tm (Understanding of the Problem) Tj ET
+0.65 G 0.5 w 522 702 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 708.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 679 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 685.0 Tm (2) Tj ET
+0.65 G 0.5 w 102 679 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 685.0 Tm (Algorithm / Procedure / Program Design) Tj ET
+0.65 G 0.5 w 522 679 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 685.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 656 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 662.0 Tm (3) Tj ET
+0.65 G 0.5 w 102 656 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 662.0 Tm (Implementation and Execution) Tj ET
+0.65 G 0.5 w 522 656 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 662.0 Tm (15) Tj ET
+0.65 G 0.5 w 52 633 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 639.0 Tm (4) Tj ET
+0.65 G 0.5 w 102 633 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 639.0 Tm (Output and Result Verification) Tj ET
+0.65 G 0.5 w 522 633 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 639.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 610 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 616.0 Tm (5) Tj ET
+0.65 G 0.5 w 102 610 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 616.0 Tm (GitHub Repository Submission) Tj ET
+0.65 G 0.5 w 522 610 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 616.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 587 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 593.0 Tm (6) Tj ET
+0.65 G 0.5 w 102 587 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 593.0 Tm (Viva Voce) Tj ET
+0.65 G 0.5 w 522 587 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 593.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 564 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 570.0 Tm () Tj ET
+0.65 G 0.5 w 102 564 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 570.0 Tm (Total) Tj ET
+0.65 G 0.5 w 522 564 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 570.0 Tm (50) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 2) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000034 00000 n 
+0000000083 00000 n 
+0000000145 00000 n 
+0000000244 00000 n 
+0000000342 00000 n 
+0000000437 00000 n 
+0000003653 00000 n 
+0000003799 00000 n 
+0000006176 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6322
+%%EOF

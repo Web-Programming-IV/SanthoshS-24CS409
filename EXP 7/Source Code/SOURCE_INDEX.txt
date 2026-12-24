@@ -1,0 +1,13 @@
+EXP 7 source snapshot. Original files are copied, not moved.
+Paths below are relative to the repository root.
+.env, .env.local, .git, node_modules, and build outputs are excluded.
+
+backend/src/server.ts -> backend/src/server.ts | SHA256 E6764F6D7100018AA1DB308921D4B6871B8F8A0D87B16FED1CB2BD8EE62111C8
+backend/src/app.ts -> backend/src/app.ts | SHA256 93152CAD5B5C4E302F7D2C2D62C02ADB63ABF0A60A09954E27B650A0B08F7152
+backend/src/realtime/socketServer.ts -> backend/src/realtime/socketServer.ts | SHA256 C29B639E6A4288E5090B78A497B7A11D88B126A6ED1719AFA9B6D24F3A914FE9
+backend/src/tests/socketServer.test.ts -> backend/src/tests/socketServer.test.ts | SHA256 5784CB224E28BCDE882CF6737AE36A78B6AEA8659E6A6661E36885B69AD0B041
+src/services/realtimeSocket.ts -> src/services/realtimeSocket.ts | SHA256 8C2344166D70D83FD7E0F4A131A5EEE8B161C549DA0312D2BFA7CC1E5E4DE318
+src/components/workouts/RealtimeActivityPanel.tsx -> src/components/workouts/RealtimeActivityPanel.tsx | SHA256 053B19B5FCAAD7CC829CDA25C5497DD6B17F01D8378B2D607CCF0BFA91C52E82
+src/components/workouts/WorkoutSession.tsx -> src/components/workouts/WorkoutSession.tsx | SHA256 687DDA922973A52CF0BDA95F2C1173FB0AD859CEBD51C9BBCA3D90FC2218F36E
+src/components/workouts/WorkoutDashboard.tsx -> src/components/workouts/WorkoutDashboard.tsx | SHA256 A005288F476C19638DC49369B778CC698A6E11A0AAB9CA9DACF7635F5724F02B
+src/App.tsx -> src/App.tsx | SHA256 DC42E7AB784AF574095B960F2AADBAFB8689141C506A960E5521E40D2C56087E

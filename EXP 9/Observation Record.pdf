@@ -1,0 +1,155 @@
+%PDF-1.4
+% FitLife AI observation
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4416 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 9) Tj ET
+BT /F2 18 Tf 1 0 0 1 52.0 744.0 Tm (WEB PROGRAMMING IV) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.0 717.0 Tm (OBSERVATION RECORD  |  EXPERIMENT 9) Tj ET
+BT /F2 15 Tf 1 0 0 1 52.0 694.0 Tm (Advanced Data Operations with MongoDB) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 671.0 Tm (1. Title) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 653.0 Tm (Experiment 9: Advanced Data Operations with MongoDB) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 636.5 Tm (2. Aim) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 618.5 Tm (Summarize existing FitLife AI nutrition, workout, and activity records with authenticated MongoDB aggreg) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 605.0 Tm (ation pipelines.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 588.5 Tm (3. Algorithm) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 570.5 Tm (1. Verify the Firebase ID token and obtain the UID from verified middleware identity.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 557.0 Tm (2. Validate an optional inclusive from/to local-date pair.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 543.5 Tm (3. Match on firebaseUid and localDate.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 530.0 Tm (4. Group daily nutrition, workout, or step records and calculate sums, averages, and counts.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 516.5 Tm (5. Sort summary rows by date and return aggregate fields only.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 503.0 Tm (6. Inspect executionStats using a separate command when MongoDB is reachable; do not print documents or) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 489.5 Tm ( identifiers.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 473.0 Tm (4. Software Required) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 455.0 Tm (- Node.js, TypeScript, Express 5, and Mongoose) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 441.5 Tm (- MongoDB operators: $match, $group, $sum, $avg, and $sort) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 428.0 Tm (- Firebase Authentication middleware) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 414.5 Tm (- Node.js test runner and MongoDB explain executionStats) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 398.0 Tm (5. Program) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 380.0 Tm (Relevant implementation excerpt; full source is in the project and curated Source Code folder.) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 366.5 Tm (// backend/src/services/analyticsService.ts) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 356.5 Tm ({ $match: dateMatch\(uid, range\) },) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 346.5 Tm ({ $group: {) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 336.5 Tm (  _id: '$localDate',) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 326.5 Tm (  totalCalories: { $sum: '$calories' },) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 316.5 Tm (  averageCalories: { $avg: '$calories' },) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 306.5 Tm (} },) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 296.5 Tm ({ $sort: { _id: 1 } },) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 286.5 Tm (// Other pipelines use the same verified UID filter.) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 276.5 Tm (// The API ignores caller-supplied firebaseUid.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 263.5 Tm (6. Output) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 245.5 Tm (- Backend build and automated tests: PASS; analytics tests: 8/8.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 232.0 Tm (- Every analytics route is tested with middleware-provided identity; a caller-supplied UID is ignored.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 218.5 Tm (- Date ordering, inclusive localDate boundaries, timezone preservation, and invalid dates are covered b) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 205.0 Tm (y tests.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 191.5 Tm (- Live MongoDB synthetic-dataset check: BLOCKED before connection by Atlas DNS querySrv ECONNREFUSED; n) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 178.0 Tm (o database writes occurred.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 164.5 Tm (- Live collection indexes and executionStats: NOT VERIFIED.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 148.0 Tm (7. Result) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 130.0 Tm (The daily aggregation endpoints and safety tests are implemented. Automated tests verify pipeline struct) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 116.5 Tm (ure, date boundaries, timezone handling, and UID isolation. Actual aggregation results and live query-pl) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 103.0 Tm (an statistics remain unverified because the Atlas hostname could not be resolved.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 86.5 Tm (8. Date of Submission) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 68.5 Tm (24/12/2026 \(record preparation date; institutional submission date to be confirmed\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 1) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2379 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 9) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 741.0 Tm (9. Rubrics) Tj ET
+0.90 g 52 704 50 23 re f 0 g
+0.65 G 0.5 w 52 704 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 710.0 Tm (S.No) Tj ET
+0.90 g 102 704 420 23 re f 0 g
+0.65 G 0.5 w 102 704 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 710.0 Tm (Rubrics) Tj ET
+0.90 g 522 704 70 23 re f 0 g
+0.65 G 0.5 w 522 704 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 710.0 Tm (Marks) Tj ET
+0.65 G 0.5 w 52 681 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 687.0 Tm (1) Tj ET
+0.65 G 0.5 w 102 681 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 687.0 Tm (Understanding of the Problem) Tj ET
+0.65 G 0.5 w 522 681 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 687.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 658 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 664.0 Tm (2) Tj ET
+0.65 G 0.5 w 102 658 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 664.0 Tm (Algorithm / Procedure / Program Design) Tj ET
+0.65 G 0.5 w 522 658 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 664.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 635 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 641.0 Tm (3) Tj ET
+0.65 G 0.5 w 102 635 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 641.0 Tm (Implementation and Execution) Tj ET
+0.65 G 0.5 w 522 635 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 641.0 Tm (15) Tj ET
+0.65 G 0.5 w 52 612 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 618.0 Tm (4) Tj ET
+0.65 G 0.5 w 102 612 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 618.0 Tm (Output and Result Verification) Tj ET
+0.65 G 0.5 w 522 612 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 618.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 589 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 595.0 Tm (5) Tj ET
+0.65 G 0.5 w 102 589 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 595.0 Tm (GitHub Repository Submission) Tj ET
+0.65 G 0.5 w 522 589 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 595.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 566 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 572.0 Tm (6) Tj ET
+0.65 G 0.5 w 102 566 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 572.0 Tm (Viva Voce) Tj ET
+0.65 G 0.5 w 522 566 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 572.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 543 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 549.0 Tm () Tj ET
+0.65 G 0.5 w 102 543 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 549.0 Tm (Total) Tj ET
+0.65 G 0.5 w 522 543 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 549.0 Tm (50) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 2) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000034 00000 n 
+0000000083 00000 n 
+0000000145 00000 n 
+0000000244 00000 n 
+0000000342 00000 n 
+0000000437 00000 n 
+0000004905 00000 n 
+0000005051 00000 n 
+0000007482 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7628
+%%EOF

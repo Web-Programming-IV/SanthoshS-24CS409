@@ -1,0 +1,16 @@
+EXP 4 verification evidence
+Date: 2026-12-24
+Title label: Authentication
+Commands: npm run test:profile; cd backend; npm test
+
+Current verification summary:
+- Frontend build: PASS.
+- Backend build and automated suite: PASS (53 tests total across schema, profile API, CORS, Socket.IO, and analytics).
+- Frontend lint: PASS.
+- Frontend profile tests: PASS (8).
+- Nutrition estimator: PASS.
+- Tracker API mapping tests: PASS (3, mocked HTTP).
+
+Experiment-specific status:
+- Synthetic Firebase token error and protected-route tests passed.
+- No real Google sign-in or authenticated Firebase-backed API call was verified.

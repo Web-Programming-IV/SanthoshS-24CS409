@@ -1,0 +1,21 @@
+﻿EXP 8 source snapshot; copied from the current FitLife AI working tree.
+Paths below are relative to the repository root. Originals were not moved.
+No .env, .env.local, node_modules, .git, or generated build output is included.
+
+src/App.tsx -> src/App.tsx | SHA256 DC42E7AB784AF574095B960F2AADBAFB8689141C506A960E5521E40D2C56087E
+src/services/fitnessApi.ts -> src/services/fitnessApi.ts | SHA256 F71CB26CFA7B2AD2A70295122E98C945525CD69C37262A150AF5EF31EAA82AFA
+src/components/workouts/WorkoutDashboard.tsx -> src/components/workouts/WorkoutDashboard.tsx | SHA256 A005288F476C19638DC49369B778CC698A6E11A0AAB9CA9DACF7635F5724F02B
+backend/src/routes/nutrition.ts -> backend/src/routes/nutrition.ts | SHA256 84D33EB50ED333377104B78483DA4C33F57B8151639E5F1D243267FD798F0729
+backend/src/routes/workouts.ts -> backend/src/routes/workouts.ts | SHA256 164F97249996159174301D5FCFC3E1284302211988DCC6CD773F0CB72A8376F0
+backend/src/routes/activity.ts -> backend/src/routes/activity.ts | SHA256 0D9C2B709356580115D93DC7AF876106144867A9C1074A85FD30CFACD3F9ED6B
+backend/src/routes/progress.ts -> backend/src/routes/progress.ts | SHA256 541710A30DCD14D5DFBF0904BCF0909421D9332973F76B6518823AEAF287E0F1
+backend/src/routes/wellness.ts -> backend/src/routes/wellness.ts | SHA256 CB0E1B4188CB67D55231B5D5AC2628EFACFEC65DA7ADB8AA863D4539C321466E
+backend/src/controllers/trackerController.ts -> backend/src/controllers/trackerController.ts | SHA256 2E81286E963BDC4594DB4AABD5BB024E977BBA50E842E6716210D353DAA847D5
+backend/src/services/trackerService.ts -> backend/src/services/trackerService.ts | SHA256 F3B3C36A8C441852BF0A816FF017193E7988D0605236CF7D9671D01D586010EF
+backend/src/models/NutritionLog.ts -> backend/src/models/NutritionLog.ts | SHA256 10BC8EAFBBDCF082FAB3F71ED5B970F26FBB9E01B322C38E532D1E5F458E4372
+backend/src/models/Workout.ts -> backend/src/models/Workout.ts | SHA256 B35F51239A2AE9CFCD36719A70742FBA99454DEA30C41D3E7BF1C811341F54CC
+backend/src/models/WaterLog.ts -> backend/src/models/WaterLog.ts | SHA256 B155E06493182E2D3CBFBCE46F0AE20434076E1DD81B7DEE8A5556192309C616
+backend/src/models/ActivityLog.ts -> backend/src/models/ActivityLog.ts | SHA256 1A460CA765F67725334437F0B70D9EF5C96C1C95AFB8A4D10A47FD88AF449F40
+backend/src/models/ProgressLog.ts -> backend/src/models/ProgressLog.ts | SHA256 977042234AC5C7EDF4BA332A4A5CAED2B61C505B11BFE5FE75930ABC2E92C2FA
+backend/src/models/SleepLog.ts -> backend/src/models/SleepLog.ts | SHA256 B79BE97E5F3164B46A4D6AAECD23783D4ED21C22D8E35EFA3408E125196559E8
+backend/src/models/WellnessLog.ts -> backend/src/models/WellnessLog.ts | SHA256 D9941517D598A2862135FBFF222D201FBDD81D827D34B29FCC7D0E2D716D5C84

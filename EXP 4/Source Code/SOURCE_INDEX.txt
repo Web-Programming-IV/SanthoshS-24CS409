@@ -1,0 +1,14 @@
+EXP 4 source snapshot. Original files are copied, not moved.
+Paths below are relative to the repository root.
+.env, .env.local, .git, node_modules, and build outputs are excluded.
+
+src/Auth.tsx -> src/Auth.tsx | SHA256 55FAA5F5E1A0CF5C4BA0845B20DFEE8CDC64D787A5FAB95EC792FE9104990D3B
+src/firebase.ts -> src/firebase.ts | SHA256 729FCE2BE745844443CC3197610B2A8D2B812EC97A1BE0FCFC9A6B28DF302ACE
+src/services/profileApi.ts -> src/services/profileApi.ts | SHA256 0D7219A05AD367AB1340A82265C9369C581ADA6AFB95B4C7973AF00D96002C52
+backend/src/config/firebaseAdmin.ts -> backend/src/config/firebaseAdmin.ts | SHA256 FEC78694474A95A944A9FAF9282072224D8F3C6C28CB37C19B3669D6D51191B1
+backend/src/middleware/verifyFirebaseToken.ts -> backend/src/middleware/verifyFirebaseToken.ts | SHA256 24957B46C8A8B929D61D1FDCAA86B7FBC871D3CD1673830742EC6D9D86B01687
+backend/src/routes/auth.ts -> backend/src/routes/auth.ts | SHA256 E7E712B7256CD6DE7BAFCE4E4B37357C183EA1430F32ABE452BAEBD9123285EA
+backend/src/controllers/authController.ts -> backend/src/controllers/authController.ts | SHA256 D54B625128B15214B7151169B1CC19B82DC57CAD2A3553231D8BE4BA6DF3683F
+backend/src/types/authenticatedUser.ts -> backend/src/types/authenticatedUser.ts | SHA256 78AAA5998F2E4FD52DF940D1CE469A5FE8CE4EFB687FBF07F796D2A3D28B5F02
+backend/src/tests/profileApi.test.ts -> backend/src/tests/profileApi.test.ts | SHA256 0262BF24CA9CF0F2482EB86AFA640C52D9ECE19F619A054D8E5B82304F13CC49
+backend/src/tests/corsProfile.test.ts -> backend/src/tests/corsProfile.test.ts | SHA256 D319552F385F76A0B7E2E6DB9CF637BE9C5F82AD4867FA6CA2D72CE4728B5258

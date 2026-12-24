@@ -1,0 +1,146 @@
+%PDF-1.4
+% FitLife AI observation
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3580 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 6) Tj ET
+BT /F2 18 Tf 1 0 0 1 52.0 744.0 Tm (WEB PROGRAMMING IV) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.0 717.0 Tm (OBSERVATION RECORD  |  EXPERIMENT 6) Tj ET
+BT /F2 15 Tf 1 0 0 1 52.0 694.0 Tm (Connecting Frontend with Backend) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 671.0 Tm (1. Title) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 653.0 Tm (Experiment 6: Connecting Frontend with Backend) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 636.5 Tm (2. Aim) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 618.5 Tm (Connect FitLife AI React views to existing authenticated profile and tracker APIs while preserving brows) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 605.0 Tm (er cache data.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 588.5 Tm (3. Algorithm) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 570.5 Tm (1. After sign-in, load profile and tracker records using Firebase Bearer authentication.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 557.0 Tm (2. Request workout, meal, water, steps, weight, and recovery data.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 543.5 Tm (3. Merge MongoDB responses with account-scoped browser cache records.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 530.0 Tm (4. Render merged state in existing views and charts.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 516.5 Tm (5. Send supported new changes through existing REST endpoints; retain local-only data without automatic) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 503.0 Tm ( migration.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 486.5 Tm (4. Software Required) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 468.5 Tm (- React and TypeScript) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 455.0 Tm (- Express and Mongoose) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 441.5 Tm (- Firebase Authentication) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 428.0 Tm (- MongoDB Atlas) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 414.5 Tm (- Fetch API and browser storage) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 398.0 Tm (5. Program) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 380.0 Tm (Relevant implementation excerpt; full source is in the project and curated Source Code folder.) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 366.5 Tm (// src/services/fitnessApi.ts) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 356.5 Tm (const [workoutsRes, mealsRes, waterRes, stepsRes, weightsRes, recoveryRes] = await Promise.all\([) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 346.5 Tm (  apiRequest\(user, '/workouts', 'GET'\), apiRequest\(user, '/nutrition/meals', 'GET'\),) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 336.5 Tm (  apiRequest\(user, '/nutrition/water', 'GET'\), apiRequest\(user, '/activity/steps', 'GET'\),) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 326.5 Tm (  apiRequest\(user, '/progress/weight', 'GET'\), apiRequest\(user, '/wellness/recovery', 'GET'\),) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 316.5 Tm (]\)) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 303.5 Tm (6. Output) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 285.5 Tm (- Tracker API mapping tests passed, 3/3; HTTP was mocked.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 272.0 Tm (- Backend automated tests passed.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 258.5 Tm (- Live authenticated MongoDB persistence and browser view are not verified.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 242.0 Tm (7. Result) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 224.0 Tm (Frontend and backend integration paths exist and the mocked client tests pass. Live account data retriev) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 210.5 Tm (al and end-to-end persistence remain unverified.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 194.0 Tm (8. Date of Submission) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 176.0 Tm (24/12/2026 \(record preparation date; institutional submission date to be confirmed\)) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 159.5 Tm (9. Rubrics) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 1) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2325 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 6) Tj ET
+0.90 g 52 725 50 23 re f 0 g
+0.65 G 0.5 w 52 725 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 731.0 Tm (S.No) Tj ET
+0.90 g 102 725 420 23 re f 0 g
+0.65 G 0.5 w 102 725 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 731.0 Tm (Rubrics) Tj ET
+0.90 g 522 725 70 23 re f 0 g
+0.65 G 0.5 w 522 725 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 731.0 Tm (Marks) Tj ET
+0.65 G 0.5 w 52 702 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 708.0 Tm (1) Tj ET
+0.65 G 0.5 w 102 702 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 708.0 Tm (Understanding of the Problem) Tj ET
+0.65 G 0.5 w 522 702 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 708.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 679 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 685.0 Tm (2) Tj ET
+0.65 G 0.5 w 102 679 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 685.0 Tm (Algorithm / Procedure / Program Design) Tj ET
+0.65 G 0.5 w 522 679 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 685.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 656 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 662.0 Tm (3) Tj ET
+0.65 G 0.5 w 102 656 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 662.0 Tm (Implementation and Execution) Tj ET
+0.65 G 0.5 w 522 656 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 662.0 Tm (15) Tj ET
+0.65 G 0.5 w 52 633 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 639.0 Tm (4) Tj ET
+0.65 G 0.5 w 102 633 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 639.0 Tm (Output and Result Verification) Tj ET
+0.65 G 0.5 w 522 633 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 639.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 610 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 616.0 Tm (5) Tj ET
+0.65 G 0.5 w 102 610 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 616.0 Tm (GitHub Repository Submission) Tj ET
+0.65 G 0.5 w 522 610 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 616.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 587 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 593.0 Tm (6) Tj ET
+0.65 G 0.5 w 102 587 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 593.0 Tm (Viva Voce) Tj ET
+0.65 G 0.5 w 522 587 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 593.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 564 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 570.0 Tm () Tj ET
+0.65 G 0.5 w 102 564 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 570.0 Tm (Total) Tj ET
+0.65 G 0.5 w 522 564 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 570.0 Tm (50) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 2) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000034 00000 n 
+0000000083 00000 n 
+0000000145 00000 n 
+0000000244 00000 n 
+0000000342 00000 n 
+0000000437 00000 n 
+0000004069 00000 n 
+0000004215 00000 n 
+0000006592 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6738
+%%EOF

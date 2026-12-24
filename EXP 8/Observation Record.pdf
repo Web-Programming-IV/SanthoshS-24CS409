@@ -1,0 +1,155 @@
+%PDF-1.4
+% FitLife AI observation
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4796 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 8) Tj ET
+BT /F2 18 Tf 1 0 0 1 52.0 744.0 Tm (WEB PROGRAMMING IV) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.0 717.0 Tm (OBSERVATION RECORD  |  EXPERIMENT 8) Tj ET
+BT /F2 15 Tf 1 0 0 1 52.0 694.0 Tm (Integrating MongoDB with React for Data Display) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 671.0 Tm (1. Title) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 653.0 Tm (Experiment 8: Integrating MongoDB with React for Data Display) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 636.5 Tm (2. Aim) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 618.5 Tm (Retrieve FitLife AI records stored in MongoDB through authenticated Express APIs and display them intera) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 605.0 Tm (ctively in existing React views.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 588.5 Tm (3. Algorithm) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 570.5 Tm (1. The user signs in through the existing Firebase Authentication flow.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 557.0 Tm (2. The React data service requests meals, workouts, water, steps, weight, and recovery history in paral) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 543.5 Tm (lel with a Firebase ID token.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 530.0 Tm (3. Express middleware verifies the token and passes the verified UID to MongoDB service queries.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 516.5 Tm (4. React maps API responses, merges server records with the account-scoped browser cache, and calculate) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 503.0 Tm (s dashboard values and chart series.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 489.5 Tm (5. Dashboard and tracker views show returned values, progress indicators, and Recharts history when rec) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 476.0 Tm (ords are available.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 459.5 Tm (4. Software Required) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 441.5 Tm (- React 19, TypeScript, Vite, and Recharts) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 428.0 Tm (- Node.js, Express 5, and Mongoose) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 414.5 Tm (- MongoDB Atlas and Firebase Authentication) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 401.0 Tm (- Node.js test runner) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 384.5 Tm (5. Program) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 366.5 Tm (Relevant implementation excerpt; full source is in the project and curated Source Code folder.) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 353.0 Tm (// src/services/fitnessApi.ts) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 343.0 Tm (export async function loadAllTrackerData\(user: User\) {) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 333.0 Tm (  const [workoutsRes, mealsRes, waterRes, stepsRes, weightsRes, recoveryRes] = await Promise.all\([) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 323.0 Tm (    apiRequest\(user, '/workouts', 'GET'\), apiRequest\(user, '/nutrition/meals', 'GET'\),) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 313.0 Tm (    apiRequest\(user, '/nutrition/water', 'GET'\), apiRequest\(user, '/activity/steps', 'GET'\),) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 303.0 Tm (    apiRequest\(user, '/progress/weight', 'GET'\), apiRequest\(user, '/wellness/recovery', 'GET'\),) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 293.0 Tm (  ]\)) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 283.0 Tm (  return { workouts: workoutsRes.workouts, meals: mealsRes.meals, water: waterRes.glasses,) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 273.0 Tm (    stepHistory: stepsRes.steps, weightHistory: weightsRes.weights, sleepHistory: recoveryRes.entries }) Tj ET
+BT /F3 8 Tf 1 0 0 1 57.0 263.0 Tm (}) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 250.0 Tm (6. Output) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 232.0 Tm (- Frontend TypeScript and Vite production build: PASS.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 218.5 Tm (- Tracker API mapping tests: PASS, 3 tests; HTTP transport was mocked.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 205.0 Tm (- Backend tests: PASS, including authenticated route and model tests.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 191.5 Tm (- Authenticated live MongoDB display: NOT VERIFIED; local frontend and backend listeners were unavailab) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 178.0 Tm (le.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56.0 164.5 Tm (- Screenshots: pending; no sample-project screenshots or synthetic UI images are included.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 148.0 Tm (7. Result) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 130.0 Tm (The existing authenticated MongoDB-to-Express-to-React data path and dashboard visualizations are presen) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 116.5 Tm (t and build successfully. Mocked API tests verify request and response mapping, but do not prove live Mo) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 103.0 Tm (ngoDB retrieval or authenticated visual display. Genuine application screenshots remain pending.) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 86.5 Tm (8. Date of Submission) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.0 68.5 Tm (24/12/2026 \(record preparation date; institutional submission date to be confirmed\)) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 1) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2379 >>
+stream
+BT /F1 8 Tf 1 0 0 1 50.0 758.0 Tm (FitLife AI  |  EXP 8) Tj ET
+BT /F2 13 Tf 1 0 0 1 52.0 741.0 Tm (9. Rubrics) Tj ET
+0.90 g 52 704 50 23 re f 0 g
+0.65 G 0.5 w 52 704 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 710.0 Tm (S.No) Tj ET
+0.90 g 102 704 420 23 re f 0 g
+0.65 G 0.5 w 102 704 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 710.0 Tm (Rubrics) Tj ET
+0.90 g 522 704 70 23 re f 0 g
+0.65 G 0.5 w 522 704 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 710.0 Tm (Marks) Tj ET
+0.65 G 0.5 w 52 681 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 687.0 Tm (1) Tj ET
+0.65 G 0.5 w 102 681 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 687.0 Tm (Understanding of the Problem) Tj ET
+0.65 G 0.5 w 522 681 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 687.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 658 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 664.0 Tm (2) Tj ET
+0.65 G 0.5 w 102 658 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 664.0 Tm (Algorithm / Procedure / Program Design) Tj ET
+0.65 G 0.5 w 522 658 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 664.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 635 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 641.0 Tm (3) Tj ET
+0.65 G 0.5 w 102 635 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 641.0 Tm (Implementation and Execution) Tj ET
+0.65 G 0.5 w 522 635 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 641.0 Tm (15) Tj ET
+0.65 G 0.5 w 52 612 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 618.0 Tm (4) Tj ET
+0.65 G 0.5 w 102 612 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 618.0 Tm (Output and Result Verification) Tj ET
+0.65 G 0.5 w 522 612 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 618.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 589 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 595.0 Tm (5) Tj ET
+0.65 G 0.5 w 102 589 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 595.0 Tm (GitHub Repository Submission) Tj ET
+0.65 G 0.5 w 522 589 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 595.0 Tm (10) Tj ET
+0.65 G 0.5 w 52 566 50 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 57.0 572.0 Tm (6) Tj ET
+0.65 G 0.5 w 102 566 420 23 re S 0 G
+BT /F1 8.5 Tf 1 0 0 1 107.0 572.0 Tm (Viva Voce) Tj ET
+0.65 G 0.5 w 522 566 70 23 re S 0 G
+BT /F1 8 Tf 1 0 0 1 527.0 572.0 Tm (5) Tj ET
+0.65 G 0.5 w 52 543 50 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 57.0 549.0 Tm () Tj ET
+0.65 G 0.5 w 102 543 420 23 re S 0 G
+BT /F2 8.5 Tf 1 0 0 1 107.0 549.0 Tm (Total) Tj ET
+0.65 G 0.5 w 522 543 70 23 re S 0 G
+BT /F2 8 Tf 1 0 0 1 527.0 549.0 Tm (50) Tj ET
+BT /F1 8 Tf 1 0 0 1 280 28 Tm (Page 2) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000034 00000 n 
+0000000083 00000 n 
+0000000145 00000 n 
+0000000244 00000 n 
+0000000342 00000 n 
+0000000437 00000 n 
+0000005285 00000 n 
+0000005431 00000 n 
+0000007862 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+8008
+%%EOF

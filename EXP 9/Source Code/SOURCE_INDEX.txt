@@ -1,0 +1,19 @@
+﻿EXP 9 source snapshot; copied from the current FitLife AI working tree.
+Paths below are relative to the repository root. Originals were not moved.
+No .env, .env.local, node_modules, .git, or generated build output is included.
+
+backend/package.json -> backend/package.json | SHA256 0FA18C387B955191D1D8D38836DD8AA7E58C556FD80CDAA6A6E9C5FF104D9662
+backend/src/app.ts -> backend/src/app.ts | SHA256 93152CAD5B5C4E302F7D2C2D62C02ADB63ABF0A60A09954E27B650A0B08F7152
+backend/src/config/database.ts -> backend/src/config/database.ts | SHA256 D0DBA1385864B86C1045B412FFD8E79DDB700733BAB6DDEFB8167C7A8172063D
+backend/src/middleware/verifyFirebaseToken.ts -> backend/src/middleware/verifyFirebaseToken.ts | SHA256 24957B46C8A8B929D61D1FDCAA86B7FBC871D3CD1673830742EC6D9D86B01687
+backend/src/controllers/analyticsController.ts -> backend/src/controllers/analyticsController.ts | SHA256 7FF9FCF9837439D29F6DAF8C7471E7B4CD861AAC79265CD9051E9DED7354AD1D
+backend/src/controllers/trackerController.ts -> backend/src/controllers/trackerController.ts | SHA256 2E81286E963BDC4594DB4AABD5BB024E977BBA50E842E6716210D353DAA847D5
+backend/src/routes/analytics.ts -> backend/src/routes/analytics.ts | SHA256 1E4099870443D43B114AA1E7E439925F7E1C8292C7CD0B0A59BF0C2E90BE7E58
+backend/src/services/analyticsService.ts -> backend/src/services/analyticsService.ts | SHA256 39FE0111A00A5CC7FB34F82005530DB33A929F03E0135260710903D94F43F832
+backend/src/services/trackerService.ts -> backend/src/services/trackerService.ts | SHA256 F3B3C36A8C441852BF0A816FF017193E7988D0605236CF7D9671D01D586010EF
+backend/src/models/NutritionLog.ts -> backend/src/models/NutritionLog.ts | SHA256 10BC8EAFBBDCF082FAB3F71ED5B970F26FBB9E01B322C38E532D1E5F458E4372
+backend/src/models/Workout.ts -> backend/src/models/Workout.ts | SHA256 B35F51239A2AE9CFCD36719A70742FBA99454DEA30C41D3E7BF1C811341F54CC
+backend/src/models/ActivityLog.ts -> backend/src/models/ActivityLog.ts | SHA256 1A460CA765F67725334437F0B70D9EF5C96C1C95AFB8A4D10A47FD88AF449F40
+backend/src/tests/analytics.test.ts -> backend/src/tests/analytics.test.ts | SHA256 DF0AA2419FDF2A09F5B9AC46C931D68A43FF82E387F9A5F933A7F7A739504FB4
+backend/src/scripts/explainAnalytics.ts -> backend/src/scripts/explainAnalytics.ts | SHA256 218FB739E64EFB122CFD3465261BB181AF6D339E98FD42195A8B530B0D0BFA56
+backend/src/scripts/verifyAnalyticsMongo.ts -> backend/src/scripts/verifyAnalyticsMongo.ts | SHA256 1C49233CD50E874E399C821C147C555B3EA125DABBAE97C1E011872D93BD2A37
