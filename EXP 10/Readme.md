@@ -1,7 +1,7 @@
-# EXP 10: Deployment of MERN Application on Cloud
+# EXP 10: Production Builds and Cloud Deployment Readiness
 
-**Project:** FitLife AI  
-**Course:** Web Programming IV  
+**Project:** FitLife AI
+**Course:** Web Programming IV
 **Deployment status:** Production build readiness is verified locally. Cloud deployment and public URL verification are pending.
 
 ## Aim
@@ -58,4 +58,4 @@ Create or select a production database user with minimum required permissions, a
 
 ## Output and result
 
-Local production build results are recorded in `Output/build-verification.txt`. No public deployment URL has been created or verified. Cloud deployment remains pending.
+Local production build results are recorded in `Output/build-verification.txt`. No public deployment URL has been created or verified. Cloud deployment remains pending. The canonical PDF matches the corrected deployment-readiness title and DOCX content.

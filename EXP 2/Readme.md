@@ -1,8 +1,7 @@
 # EXP 2: Building REST APIs with Express.js and MongoDB
 
-**FitLife AI**  
-**Course:** Web Programming IV  
-**Title source:** The approved Siddharth-24CS409 sample observation record.
+**FitLife AI**
+**Course:** Web Programming IV
 
 ## Aim
 
@@ -46,7 +45,7 @@ See `Source Code/SOURCE_INDEX.txt` for original paths and SHA-256 checks. Shared
 
 ## Screenshots
 
-No FitLife AI application screenshot is included for this experiment. See `Output/EVIDENCE_STATUS.md` for the evidence still required. No image from the sample repository is used.
+`api-health-response-2026-12-20.png` shows a local API health response. It is backend health evidence, not a tracker CRUD or authenticated browser screenshot.
 
 ## Result and limitations
 

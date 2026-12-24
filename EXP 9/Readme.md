@@ -1,7 +1,7 @@
 # EXP 9: Advanced Data Operations with MongoDB
 
-**Project:** FitLife AI  
-**Course:** Web Programming IV  
+**Project:** FitLife AI
+**Course:** Web Programming IV
 **Verification status:** Aggregation pipelines, route isolation, date validation, and schema-index checks pass automated tests. Live MongoDB aggregation and execution-statistics verification remain pending: the configured Atlas hostname could not be resolved from this environment.
 
 ## Aim

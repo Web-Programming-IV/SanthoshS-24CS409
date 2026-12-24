@@ -1,8 +1,7 @@
 # EXP 1: Introduction to MERN Stack
 
-**FitLife AI**  
-**Course:** Web Programming IV  
-**Title source:** The approved Siddharth-24CS409 sample observation record.
+**FitLife AI**
+**Course:** Web Programming IV
 
 ## Aim
 
@@ -46,7 +45,7 @@ See `Source Code/SOURCE_INDEX.txt` for original paths and SHA-256 checks. Shared
 
 ## Screenshots
 
-No FitLife AI application screenshot is included for this experiment. See `Output/EVIDENCE_STATUS.md` for the evidence still required. No image from the sample repository is used.
+`fitlife-dashboard-overview-2026-12-20.png` is a genuine FitLife AI dashboard capture. It shows empty account metrics and documents the running interface only; it does not establish live authentication or database-backed data. The canonical PDF includes this screenshot and the corrected observation record content.
 
 ## Result and limitations
 

@@ -1,8 +1,7 @@
-# EXP 4: User Authentication with JWT
+# EXP 4: Firebase Authentication and Protected API Routes
 
-**FitLife AI**  
-**Course:** Web Programming IV  
-**Title source:** The approved Siddharth-24CS409 sample observation record.
+**FitLife AI**
+**Course:** Web Programming IV
 
 ## Aim
 
@@ -47,8 +46,8 @@ See `Source Code/SOURCE_INDEX.txt` for original paths and SHA-256 checks. Shared
 
 ## Screenshots
 
-`Output/firebase-sign-in-providers.png` is included in the editable observation record and the current `Observation Record.pdf`. The two additional source screenshots in `Output/` show the auth route and token verification middleware. They document code/configuration only, not successful live sign-in or an issued Firebase ID token. No image from the sample repository is used.
+`Output/firebase-sign-in-providers.png` is included in the editable observation record and the current `Observation Record.pdf`. The two additional source screenshots in `Output/` show the auth route and token verification middleware. They document code/configuration only, not successful live sign-in or an issued Firebase ID token. The canonical PDF now matches the corrected Firebase title and DOCX; the prior JWT export is preserved as a backup.
 
 ## Result and limitations
 
-The implementation uses Firebase Authentication and verifies Firebase ID tokens. The sample title says JWT; this record does not claim that FitLife AI issues or uses a separate JWT. Provider configuration is documented; live sign-in verification remains pending.
+The implementation uses Firebase Authentication and verifies Firebase ID tokens. FitLife AI uses Firebase Authentication and verifies Firebase ID tokens. The provider configuration and source screenshots document setup and implementation; successful live sign-in remains unverified.

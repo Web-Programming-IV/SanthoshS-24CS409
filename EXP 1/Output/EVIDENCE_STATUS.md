@@ -1,11 +1,6 @@
-# EXP 1 evidence status
+## EXP 1 evidence status
 
-**Implementation status:** See the observation record result.  
-**Automated evidence:** See `verification.txt`.  
-**Genuine FitLife AI screenshots:** `backend-startup-2026-12-19.png` shows the local backend starting and reporting a MongoDB connection at capture time.  
-**Sample-project screenshots:** Not used.
+**Verification:** See `verification.txt`; local frontend and backend builds passed.
+**Output images:** `backend-startup-2026-12-19.png` is a backend startup/database connection capture. `fitlife-dashboard-overview-2026-12-20.png` is one genuine FitLife AI UI screenshot, embedded in the DOCX and corrected PDF. The dashboard shows empty account metrics; it does not establish current database connectivity, authenticated behavior, or deployment.
 
-The MERN architecture and local production builds are present. Live browser and database behavior are not inferred from the build alone.
-
-
-This is historical local runtime evidence; it does not establish current deployment or authenticated behavior. Live end-to-end claims remain outside this record.
+**PDF consistency:** The corrected PDF is present as `Observation Record.pdf` and includes the current title/output text and dashboard screenshot.

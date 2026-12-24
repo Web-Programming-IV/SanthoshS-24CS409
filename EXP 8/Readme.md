@@ -1,7 +1,7 @@
 # EXP 8: Integrating MongoDB with React for Data Display
 
-**Project:** FitLife AI  
-**Course:** Web Programming IV  
+**Project:** FitLife AI
+**Course:** Web Programming IV
 **Verification status:** The source integration and automated API mapping are verified. Authenticated live MongoDB display and screenshots remain pending because the local services were unavailable during this run.
 
 ## Aim

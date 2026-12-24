@@ -1,8 +1,7 @@
 # EXP 5: Form Validation and Error Handling in React
 
-**FitLife AI**  
-**Course:** Web Programming IV  
-**Title source:** The approved Siddharth-24CS409 sample observation record.
+**FitLife AI**
+**Course:** Web Programming IV
 
 ## Aim
 
@@ -46,7 +45,7 @@ See `Source Code/SOURCE_INDEX.txt` for original paths and SHA-256 checks. Shared
 
 ## Screenshots
 
-No FitLife AI application screenshot is included for this experiment. See `Output/EVIDENCE_STATUS.md` for the evidence still required. No image from the sample repository is used.
+`fitlife-profile-form-2026-12-20.png` documents the FitLife AI profile form and preference controls. It does not show a validation error or establish form submission behavior.
 
 ## Result and limitations
 

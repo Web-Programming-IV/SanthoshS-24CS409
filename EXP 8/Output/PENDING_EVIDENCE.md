@@ -7,4 +7,4 @@ Pending genuine screenshots from an authenticated FitLife AI session:
 3. Activity Tracker chart showing dated step records.
 4. Progress Reports showing dated weight or nutrition history.
 
-No sample-project images or mock UI screenshots are included. Automated API mapping tests are separate evidence and do not prove live MongoDB rendering.
+The supplied FitLife AI evidence set contains no authenticated screenshots of MongoDB-backed account records or rendered live history. Automated API mapping tests do not establish live MongoDB rendering.

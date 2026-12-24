@@ -1,8 +1,7 @@
 # EXP 3: Building the Frontend with React
 
-**FitLife AI**  
-**Course:** Web Programming IV  
-**Title source:** The approved Siddharth-24CS409 sample observation record.
+**FitLife AI**
+**Course:** Web Programming IV
 
 ## Aim
 
@@ -46,7 +45,7 @@ See `Source Code/SOURCE_INDEX.txt` for original paths and SHA-256 checks. Shared
 
 ## Screenshots
 
-Six genuine FitLife AI interface screenshots are included in `Output/` and inserted in the editable observation record and its PDF: dashboard overview, dashboard activity and nutrition, workout planner, featured workouts, nutrition empty state, and meal suggestions. These capture visible interface states; they do not establish authenticated account persistence or responsive behavior across devices. No image from the sample repository is used.
+Eight genuine FitLife AI interface screenshots are included in `Output/` and inserted in the editable observation record. The canonical PDF contains all eight figures: dashboard overview, dashboard activity and nutrition, workout planner, featured workouts, nutrition empty state, meal suggestions, Sleep & Wellness, and AI Assistant. These capture visible interface states; they do not establish authenticated account persistence or responsive behavior across devices.
 
 ## Result and limitations
 
